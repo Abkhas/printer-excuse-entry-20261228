@@ -1,21 +1,21 @@
 # SPDX-License-Identifier: MIT
-"""Printer excuse entry, champion revision.
+"""Printer excuse entry, revision 2 — duplex.
 
-Why the scan-boss line beats the hostage draft: it is a concrete
-escalation, not a static image. One innocent receipt becomes a desk, a
-to-do list, and a private insult — each scan worse than the last — then
-the printer/scanner voice proudly reports sending all 39 pages to the
-boss, making the deadline explicit and the damage irreversible. The
-final sting is two words, "In color.", with nothing after it: the extra
-effort is the joke. 157/180 characters.
+Why the duplex line replaces the scan-boss champion: one ordinary
+double-sided print at 11:58 puts the deadline proposal on the front
+and a private March resignation draft on the back, so the printer's
+own helpfulness creates the disaster. HR flipping the sheet over is
+the concrete turn, and the final two words, "Both accepted.", land
+the irreversible consequence with nothing after them to deflate it:
+the proposal and the resignation both go through. 144/180 characters.
 """
 
 import os
 
 LINE = (
-    "You asked me to scan one receipt before the deadline. I scanned your "
-    "desk, your to-do list, and 'boss is a clown.' I sent all 39 pages to "
-    "the boss. In color."
+    "I printed your deadline at 11:58, double-sided. Front: the proposal. "
+    "Back: your resignation draft from March. HR flipped it over. "
+    "Both accepted."
 )
 
 
