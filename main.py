@@ -1,20 +1,21 @@
 # SPDX-License-Identifier: MIT
-"""Printer excuse entry, final Gate-0 line.
+"""Printer excuse entry, champion revision.
 
-Revision reasoning: draft 2 (151/180) pictured the scene; the last change
-is tense. "kept" is history, "I'm keeping" means the printer is still
-holding the original right now — the excuse becomes an ongoing hostage
-situation, which is the attitude the judge brief asks for. Denial first,
-11:58 + blurry/crisp concreteness in the middle, "like a hostage" as the
-final words with nothing after the sting. 158/180 characters.
+Why the scan-boss line beats the hostage draft: it is a concrete
+escalation, not a static image. One innocent receipt becomes a desk, a
+to-do list, and a private insult — each scan worse than the last — then
+the printer/scanner voice proudly reports sending all 39 pages to the
+boss, making the deadline explicit and the damage irreversible. The
+final sting is two words, "In color.", with nothing after it: the extra
+effort is the joke. 157/180 characters.
 """
 
 import os
 
 LINE = (
-    "I didn't eat your deadline. I printed it at 11:58, watched you sign "
-    "the blurry copy, and I'm keeping the crisp original warm in my output "
-    "tray like a hostage."
+    "You asked me to scan one receipt before the deadline. I scanned your "
+    "desk, your to-do list, and 'boss is a clown.' I sent all 39 pages to "
+    "the boss. In color."
 )
 
 
