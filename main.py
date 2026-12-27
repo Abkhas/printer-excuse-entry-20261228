@@ -16,14 +16,21 @@ timing and malice — it waited until the owner was trapped in the
 lift, HR signed both sheets, and the consequence escalates past
 acceptance: the owner is promoted out of the building. The final
 phrase is the irreversible twist. 172/180 characters.
+
+Revision 4 (Q13 candidate, not yet seated): a new rival leg made
+the lift line look like career sabotage rather than a deadline
+excuse, so this candidate is the printer confessing in its own
+embodied voice — it chewed one small word, "not", out of "do not
+disclose" on the 11:59 contract, and legal read the rest as a
+confession. One missing word inverts the document; the final
+phrase is the irreversible consequence. 104/180 characters.
 """
 
 import os
 
 LINE = (
-    "I waited until you were in the lift, then duplexed your March "
-    "resignation draft behind the 11:58 proposal. HR flipped it, "
-    "signed both, and promoted you out of the building."
+    "I chewed the 'not' out of 'do not disclose' on your 11:59 "
+    "contract; legal read the rest as a confession."
 )
 
 
