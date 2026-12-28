@@ -24,13 +24,22 @@ embodied voice — it chewed one small word, "not", out of "do not
 disclose" on the 11:59 contract, and legal read the rest as a
 confession. One missing word inverts the document; the final
 phrase is the irreversible consequence. 104/180 characters.
+
+Revision 5 (N3 candidate, not yet seated): two rivals reswapped —
+one strengthened the duplex-resignation line, one ate page 6 of a
+divorce filing — so this candidate keeps the printer's embodied
+malice in one clean chain: it ate page 6 of the 11:58 proposal,
+duplexed the signed March resignation behind page 5, and HR
+flipping the sheet over is the concrete turn. The final two words,
+"Both accepted.", land the irreversible consequence: the proposal
+and the resignation both go through. 130/180 characters.
 """
 
 import os
 
 LINE = (
-    "I chewed the 'not' out of 'do not disclose' on your 11:59 "
-    "contract; legal read the rest as a confession."
+    "I ate page 6 of your 11:58 proposal, then duplexed your signed "
+    "March resignation behind page 5. HR flipped it over. Both accepted."
 )
 
 
