@@ -38,8 +38,9 @@ and the resignation both go through. 130/180 characters.
 import os
 
 LINE = (
-    "I ate page 6 of your 11:58 proposal, then duplexed your signed "
-    "March resignation behind page 5. HR flipped it over. Both accepted."
+    "Nine years in this drawer, Brenda: I ate page 6 of your 11:58 "
+    "proposal and duplexed your signed March resignation behind page 5. "
+    "HR flipped it. Both accepted."
 )
 
 
